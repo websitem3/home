@@ -37,25 +37,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
 <style>
-
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1848509329496857');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1848509329496857&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-  
 /* =====================================================
    ROOT & RESET
 ===================================================== */
@@ -1028,7 +1009,9 @@ footer{border-top:1px solid var(--line);padding:70px 0 0;background:linear-gradi
   background:radial-gradient(120% 100% at 30% -6%, rgba(34,211,238,.35), transparent 62%);
   opacity:0;transition:opacity .35s;
 }
-.socials a span{position:relative;z-index:1}
+.socials a svg{position:relative;z-index:1;width:20px;height:20px;fill:currentColor}
+.socials a[aria-label="Instagram"] svg{fill:none;stroke:currentColor;stroke-width:2}
+.socials a[aria-label="Instagram"] svg .socials-dot{fill:currentColor;stroke:none}
 .socials a:hover{
   color:#04060f;transform:translateY(-4px);
   box-shadow:
@@ -1255,8 +1238,28 @@ body{transition:background-color .3s,color .3s}
   :root[data-theme="light"] .nav-links{background:rgba(248,250,253,.98)}
 }
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1848509329496857');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<!-- Meta Pixel Code (noscript) -->
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1848509329496857&ev=PageView&noscript=1"
+alt=""
+/></noscript>
+<!-- End Meta Pixel Code (noscript) -->
 
 <!-- =====================================================
      SVG GRADIENT DEFS
@@ -1312,7 +1315,7 @@ body{transition:background-color .3s,color .3s}
   <div class="toast-ico"><span>⚡</span></div>
   <div class="toast-body">
     <strong>// System Online</strong>
-    <p>Selamat datang di websitem3 konsultasi gratis siap dimulai.</p>
+    <p>Selamat datang di websitem3 — konsultasi gratis siap dimulai.</p>
   </div>
   <button class="toast-x" id="toastX" aria-label="Tutup notifikasi">✕</button>
 </div>
@@ -1342,8 +1345,6 @@ body{transition:background-color .3s,color .3s}
 
 <div class="page">
 
-  
-  
 <!-- =====================================================
      NAVBAR
 ===================================================== -->
@@ -1444,7 +1445,7 @@ body{transition:background-color .3s,color .3s}
     <div class="sec-head center reveal">
       <span class="eyebrow">// Layanan</span>
       <h2 class="title">Modul <span class="grad">Solusi Digital</span></h2>
-      <p class="lead">Setiap layanan dirancang presisi seperti modul sistem 3D siap dikombinasikan sesuai kebutuhan Anda.</p>
+      <p class="lead">Setiap layanan dirancang presisi seperti modul sistem 3D — siap dikombinasikan sesuai kebutuhan Anda.</p>
     </div>
 
     <div class="grid-3">
@@ -1544,7 +1545,7 @@ body{transition:background-color .3s,color .3s}
           </svg>
         </div>
         <h3>Desain Responsif</h3>
-        <p>Tampilan sempurna di semua perangkat desktop, tablet, dan smartphone tanpa kompromi.</p>
+        <p>Tampilan sempurna di semua perangkat — desktop, tablet, dan smartphone tanpa kompromi.</p>
       </article>
 
       <article class="card reveal" style="--c1:#a3e635;--d:.02s">
@@ -1628,7 +1629,7 @@ body{transition:background-color .3s,color .3s}
           </svg>
         </div>
         <h3>Support &amp; Maintenance</h3>
-        <p>Dukungan penuh pasca peluncuran, termasuk pembaruan keamanan dan perbaikan berkala.</p>
+        <p>Dukungan penuh pasca-peluncuran, termasuk pembaruan keamanan dan perbaikan berkala.</p>
       </article>
 
     </div>
@@ -1837,7 +1838,7 @@ body{transition:background-color .3s,color .3s}
         </ul>
         <span class="pkg-seo">SEO Tinggi</span>
         <p class="pkg-target">Portofolio pribadi, undangan digital, atau profil usaha kecil dengan anggaran minim.</p>
-        <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20tertarik%20dengan%20Paket%2001%20seharga%20Rp200.000.%20Mohon%20info%20selanjutnya." class="btn btn-ghost btn-sm" target="_blank" rel="noopener">// Pilih Paket</a>
+        <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20tertarik%20dengan%20Paket%2001%20seharga%20Rp250.000.%20Mohon%20info%20selanjutnya." class="btn btn-ghost btn-sm" target="_blank" rel="noopener">// Pilih Paket</a>
       </article>
 
       <!-- 2 -->
@@ -1864,7 +1865,7 @@ body{transition:background-color .3s,color .3s}
         </ul>
         <span class="pkg-seo">SEO Tinggi</span>
         <p class="pkg-target">UMKM lokal atau personal branding yang ingin tampil dengan domain kustom profesional.</p>
-        <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20tertarik%20dengan%20Paket%2002%20seharga%20Rp200.000.%20Mohon%20info%20selanjutnya." class="btn btn-ghost btn-sm" target="_blank" rel="noopener">// Pilih Paket</a>
+        <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20tertarik%20dengan%20Paket%2002%20seharga%20Rp250.000.%20Mohon%20info%20selanjutnya." class="btn btn-ghost btn-sm" target="_blank" rel="noopener">// Pilih Paket</a>
       </article>
 
       <!-- 3 -->
@@ -1944,7 +1945,7 @@ body{transition:background-color .3s,color .3s}
           <li><span>Masa Aktif</span><b>1 Tahun</b></li>
         </ul>
         <span class="pkg-seo">SEO Tinggi</span>
-        <p class="pkg-target">Profil perusahaan (Company Profile), penyedia jasa, atau katalog produk skala kecil - menengah.</p>
+        <p class="pkg-target">Profil perusahaan (Company Profile), penyedia jasa, atau katalog produk skala kecil-menengah.</p>
         <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20tertarik%20dengan%20Paket%2005%20seharga%20Rp500.000.%20Mohon%20info%20selanjutnya." class="btn btn-ghost btn-sm" target="_blank" rel="noopener">// Pilih Paket</a>
       </article>
 
@@ -2007,7 +2008,7 @@ body{transition:background-color .3s,color .3s}
         <span class="pkg-num">08</span>
         <div class="pkg-image" style="--c1:#a3e635" aria-hidden="true">
           <div class="mini">
-            <div class="mini-bar"><i></i><i></i><i></i><span class="mini-domain">nama.net / .shop / .io / .dll</span></div>
+            <div class="mini-bar"><i></i><i></i><i></i><span class="mini-domain">nama.net / .shop / .io</span></div>
             <div class="mini-body">
               <div class="mini-hero"></div>
               <div class="mini-line"></div>
@@ -2020,7 +2021,7 @@ body{transition:background-color .3s,color .3s}
         <div class="pkg-per">/ sesuai kebutuhan</div>
         <ul class="pkg-specs">
           <li><span>Hosting</span><b>Sesuai Pilihan</b></li>
-          <li><span>Domain</span><b>.net / .shop / .io / .dll</b></li>
+          <li><span>Domain</span><b>.net / .shop / .io</b></li>
           <li><span>Halaman</span><b>Menyesuaikan</b></li>
           <li><span>Masa Aktif</span><b>Harga Pasar</b></li>
         </ul>
@@ -2122,12 +2123,12 @@ body{transition:background-color .3s,color .3s}
     <div class="faq-list">
       <div class="faq reveal" style="--d:.02s">
         <button class="faq-q">Berapa lama proses pembuatan website? <span class="faq-ico"><span>+</span></span></button>
-        <div class="faq-a"><p>Rata-rata pengerjaan 3 - 7 hari kerja, tergantung kompleksitas dan jumlah halaman. Untuk paket Enterprise bisa lebih lama sesuai kebutuhan.</p></div>
+        <div class="faq-a"><p>Rata-rata pengerjaan 2–4 hari kerja, tergantung kompleksitas dan jumlah halaman. Untuk paket Enterprise bisa lebih lama sesuai kebutuhan.</p></div>
       </div>
 
       <div class="faq reveal" style="--d:.06s">
         <button class="faq-q">Apakah sudah termasuk domain dan hosting? <span class="faq-ico"><span>+</span></span></button>
-        <div class="faq-a"><p>Ya, semua paket websitem3 sudah termasuk domain (.com / .id) dan hosting untuk periode yang tertera di paket. Perpanjangan bisa dilakukan setiap tahun.</p></div>
+        <div class="faq-a"><p>Ya, semua paket websitem3 sudah termasuk domain (.github.io, .my.id, .com, .id, dll) dan hosting untuk periode yang tertera di paket. Perpanjangan bisa dilakukan setiap tahun.</p></div>
       </div>
 
       <div class="faq reveal" style="--d:.1s">
@@ -2137,7 +2138,7 @@ body{transition:background-color .3s,color .3s}
 
       <div class="faq reveal" style="--d:.14s">
         <button class="faq-q">Apakah website saya SEO friendly? <span class="faq-ico"><span>+</span></span></button>
-        <div class="faq-a"><p>Ya. Semua website yang kami buat sudah menerapkan struktur HTML semantik, meta tag lengkap, kecepatan optimal, mobile friendly, dan siap diindeks Google.</p></div>
+        <div class="faq-a"><p>Ya. Semua website yang kami buat sudah menerapkan struktur HTML semantik, meta tag lengkap, kecepatan optimal, mobile-friendly, dan siap diindeks Google.</p></div>
       </div>
 
       <div class="faq reveal" style="--d:.18s">
@@ -2158,7 +2159,7 @@ body{transition:background-color .3s,color .3s}
       <div class="cta-orb b"></div>
       <h2>Siap <span class="grad">Streamline Business</span> Anda?</h2>
       <p>Konsultasi gratis bersama websitem3 sekarang. Tim kami akan membantu Anda merancang solusi digital bertaraf masa depan untuk bisnis Anda.</p>
-      <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20ingin%20konsultasi%20pembuatan%20website." class="btn btn-primary btn-lg" target="_blank" rel="noopener">// Konsultasi Sekarang </a>
+      <a href="https://wa.me/6285882729118?text=Halo%20websitem3%2C%20saya%20ingin%20konsultasi%20pembuatan%20website." class="btn btn-primary btn-lg" target="_blank" rel="noopener">// Konsultasi Gratis ✈</a>
     </div>
   </div>
 </section>
@@ -2172,12 +2173,25 @@ body{transition:background-color .3s,color .3s}
       <div class="f-brand">
         <a href="#hero" class="logo" aria-label="websitem3 home"><img class="logo-mark" src="gambar/logo.png" alt="websitem3"></a>
         <div class="f-tag">Streamline Your Business</div>
-        <p>websitem3 Jasa pembuatan website profesional, cepat, dan SEO friendly untuk bisnis Anda.</p>
+        <p>websitem3 — Jasa pembuatan website profesional, cepat, dan SEO friendly untuk bisnis Anda.</p>
         <div class="socials">
-          <a href="#" aria-label="Instagram"><span>IG</span></a>
-          <a href="#" aria-label="Facebook"><span>FB</span></a>
-          <a href="#" aria-label="Twitter"><span>TW</span></a>
-          <a href="#" aria-label="LinkedIn"><span>IN</span></a>
+          <a href="https://www.instagram.com/meweb29/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle class="socials-dot" cx="17.5" cy="6.5" r="1"></circle>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61595355238257&amp;locale=id_ID" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13.5 21v-8h2.8l.4-3.1h-3.2v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4z"></path>
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@websitem3" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19.6 8.2a7.1 7.1 0 0 1-4.2-1.4v7.1a5.8 5.8 0 1 1-5-5.7v3.6a2.3 2.3 0 1 0 1.6 2.2V2.8h3.4c.2 2 1.8 3.7 4.2 3.9v1.5z"></path>
+            </svg>
+          </a>
         </div>
       </div>
 
@@ -2211,7 +2225,7 @@ body{transition:background-color .3s,color .3s}
     </div>
 
     <div class="f-bottom">
-      <div class="ops"><i></i> © <span id="year">2025</span> websitem3 All systems operational.</div>
+      <div class="ops"><i></i> © <span id="year">2025</span> websitem3 — All systems operational.</div>
       <nav>
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
